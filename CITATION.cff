@@ -1,0 +1,30 @@
+# このファイルは metadata.yml から自動生成されます。直接編集しないでください。
+cff-version: 1.2.0
+message: このデータを利用する場合は、以下のとおり引用してください。
+type: dataset
+title: 関東大震災震災復興橋梁（東京市）
+abstract: '関東大震災からの復興事業で架けられた橋梁と、在来の橋梁の位置を、『帝都復興事業圖表』（東京市役所, 1930）の図から作成したポイントデータです。
+
+  原図の凡例にしたがい、施行者（復興局施行・東京市施行・在来）と構造（木橋・鉄橋・鉄筋コンクリート橋）で区分しています。'
+authors:
+- family-names: 佐々木
+  given-names: 里菜
+  affiliation: 東京都立大学
+- family-names: 松澤
+  given-names: 智佳子
+  affiliation: 東京都立大学
+- family-names: 益邑
+  given-names: 明伸
+  affiliation: 東京都立大学
+version: 1.0.0
+date-released: '2026-12-12'
+license: CC-BY-4.0
+keywords:
+- 関東大震災
+- 震災復興
+- 復興橋梁
+- 橋梁
+- 東京
+- GIS
+url: https://masumura-lab.jp/dr_gis/datasets/drgis-1923-great-kanto-eq-bridge/
+repository-code: https://github.com/masumura-lab/drgis-1923-great-kanto-eq-bridge
