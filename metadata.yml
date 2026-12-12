@@ -1,0 +1,68 @@
+# 災害復興GISデータアーカイブ データセットのメタデータ
+
+id: drgis-1923-great-kanto-eq-bridge
+title:
+  ja: 関東大震災震災復興橋梁（東京市）
+  en: Bridges in the reconstruction projects after the 1923 Great Kanto Earthquake (Tokyo City)
+description:
+  ja: |
+    関東大震災からの復興事業で架けられた橋梁と、在来の橋梁の位置を、『帝都復興事業圖表』（東京市役所, 1930）の図から作成したポイントデータです。
+    原図の凡例にしたがい、施行者（復興局施行・東京市施行・在来）と構造（木橋・鉄橋・鉄筋コンクリート橋）で区分しています。
+  en: |
+    Point locations of bridges built by the national Reconstruction Bureau and Tokyo City after the 1923 Great Kanto Earthquake, and existing bridges, digitized from a 1930 map, classified by builder and structure.
+event: 1923-great-kanto-eq
+regions: [東京市]
+period: "1923-1930"
+version: 1.0.0
+release_date: "2026-12-12"     # TODO: 実際の初回リリース日
+concept_doi: null
+
+creators:
+  - family_name: 佐々木
+    given_name: 里菜
+    affiliation: 東京都立大学
+  - family_name: 松澤
+    given_name: 智佳子
+    affiliation: 東京都立大学
+  - family_name: 益邑
+    given_name: 明伸
+    affiliation: 東京都立大学
+contributors: []
+
+license: CC-BY-4.0
+citation_text: 「災害復興GISデータアーカイブ」
+
+sources:
+  - text: 東京市『帝都復興事業圖表』東京市役所, 1930（（公財）後藤・安田記念東京都市研究所 市政専門図書館所蔵、同館よりデータの提供を受けた）
+method: |
+  （公財）後藤・安田記念東京都市研究所 市政専門図書館所蔵の『帝都復興事業圖表』のデータの提供を受け、佐々木里菜・松澤智佳子・益邑明伸が橋梁の図を独自にジオリファレンスし、凡例の記号ごとに橋梁の位置をポイントとしてトレースした（2022年12月〜2023年5月）。
+  2026年の移行時に、区分の番号（category）に施行者（builder）と構造（structure）の列を加えた。
+accuracy: |
+  原図のジオリファレンスとトレースによる位置誤差を含み、実際の橋の位置から100m程度ずれる場合がある。
+  橋の名称は収録していない。
+crs: 6668
+
+files:
+  - id: tokyo
+    path: data/tokyo.geojson
+    title: 東京市
+    geometry_type: Point
+
+attributes:
+  - name: category
+    type: integer
+    description: 原図の凡例の区分（1〜3：復興局施行、4〜6：東京市施行、7〜9：在来。各3区分は順に木橋・鉄橋・鉄筋コンクリート橋）
+  - name: builder
+    type: string
+    description: 施行者（"復興局施行" / "東京市施行" / "在来"）
+  - name: structure
+    type: string
+    description: 構造（"木橋" / "鉄橋" / "鉄筋コンクリート橋"。原図の表記は「鉄筋混凝土橋」）
+
+extra_assets: []                # 原図（帝都復興事業圖表）の画像は公開しない（2026-12-12 決定）
+
+related_maps:
+  - title: 地図と振り返る関東大震災100年
+    url: https://experience.arcgis.com/experience/b200443172c240b1b14bac79fb8e386b
+related_publications: []
+keywords: [関東大震災, 震災復興, 復興橋梁, 橋梁, 東京, GIS]
